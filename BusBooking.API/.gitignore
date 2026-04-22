@@ -1,0 +1,37 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code / Visual Studio
+.vscode/
+.idea/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# NuGet
+*.nupkg
+packages/
+
+# EF Core migrations snapshot temp
+*.db
+
+# Node (frontend safety)
+node_modules/
+
+# Angular build
+dist/
